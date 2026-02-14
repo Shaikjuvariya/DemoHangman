@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hangman Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🎯 Hangman Game</h1>
+
+  <div class="game-box">
+    <p id="wordDisplay">_ _ _ _ _</p>
+
+    <p>Wrong Letters: <span id="wrongLetters"></span></p>
+    <p>Chances Left: <span id="chances">6</span></p>
+
+    <input type="text" id="letterInput" maxlength="1" placeholder="Enter a letter">
+    <button onclick="guessLetter()">Guess</button>
+
+    <p id="message"></p>
+    <button onclick="restartGame()" class="restart">Restart Game</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
